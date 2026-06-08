@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "project-notes": {
+      "command": "node",
+      "args": ["C:\\Users\\Admin\\Documents\\PROJECTS\\mcp-servers\\mcp1\\dist\\index.js"]
+    }
+  }
+}

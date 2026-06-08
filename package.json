@@ -1,0 +1,27 @@
+{
+  "name": "project-notes-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for project notes — add, search, and summarize codebase notes",
+  "type": "module",
+  "bin": {
+    "project-notes-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "typescript": "^6.0.3"
+  }
+}
